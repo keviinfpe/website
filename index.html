@@ -127,19 +127,41 @@
 
          <!-- tables -->
 
-         <table>
-            <tr>
-                <th>Monday</th>
-                <th>Tuesday</th>
-                <th>Wednesday</th>
-                <th>Thursday</th>
-                <th>Firday</th>
-                <th>Saturday</th>
-                <th>Sunday</th>
+         <table border="1" style="background-color: black;">
+            <caption><h3>Store Hours</h3></caption>
+            <tr align="center" style="background-color: lightblue;">
+                <th width="100">Monday</th>
+                <th width="100">Tuesday</th>
+                <th width="100">Wednesday</th>
+                <th width="100">Thursday</th>
+                <th width="100">Firday</th>
+                <th width="100">Saturday</th>
+                <th width="100">Sunday</th>
             </tr>
-            <tr>
-                <th></th>
-            </tr>
+            <tr align="center" style="background-color: aliceblue;">
+                <td>9-5</td>
+                <td>9-5</td>
+                <td>9-5</td>
+                <td>9-5</td>
+                <td>9-5</td>
+                <td>10-2</td>
+                <td>Closed</td>
+                </tr>
          </table>
+         <!-- Buttons -->
+        <hr>
+        <a href="page2.html">
+        <button style="font-size: 2rem; background-color: lightgray; border-radius:1rem;">Page 2</button>
+        </a>
+
+         <button onclick="doSomething()" style="font-size: 2rem; background-color: lightgray; border-radius:1rem;">Javascript</button>
+
+        <p id="greeting">Hello</p>
+
+         <script>
+            function doSomething(){
+                document.getElementById("greeting").innerHTML = "Goodbye";
+            }
+         </script>
     </body>
 </html>
