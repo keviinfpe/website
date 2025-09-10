@@ -8,8 +8,18 @@
     </head>
     <body>
 
+        <!-- header -->
+         <header style="text-align:center; background-color: #4BC9C7;">
+            <h1>hi. i kevin.</h1>
+            <image src="images/favicon.png" height="176"></image>
+            <h3>
+            <a href="https://www.tiktok.com/@keviin_fpe" target="_blank"> tiktoka</a>
+            </h3>
+            <hr> 
+        </header>
+
         <!-- hyperlink -->
-        
+      <main>  
         <a href="https://www.google.com/"
         target="_blank"
         title="Goes to Google.com">
@@ -163,5 +173,65 @@
                 document.getElementById("greeting").innerHTML = "Goodbye";
             }
          </script>
+
+         <hr>
+
+        <!-- forms -->
+
+          <form action="" method="post" emctype="multipart/form-data">
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" placeholder="Spongebob" minlength="6" maxlength="15" required><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" minlength="6" maxlength="15" required><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="example@website.com"><br>
+
+            <label for="phone">Phone #:</label>
+            <input type="tel" id="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br> 
+
+            <label for="bday">Birthdate:</label>
+            <input type="date" id="bday"><br> 
+
+            <label for="quantity">Qtuantity:</label>
+            <input type="number" id="quantity" min="0" value="1"><br>
+            
+            <label for="title">Title:</label><br>
+            
+            <label for="Ms.">Mr.</label>
+            <input type="radio" id="Ms." value="Ms." name="title">
+            <label for="Mr.">Mr.</label>
+            <input type="radio" id="Mr." value="Mr." name="title">
+            <label for="PhD.">PhD.</label>
+            <input type="radio" id="PhD." value="PhD." name="title"><br> 
+
+            <label for="payment">payment</label>
+            <select id="payment">
+                <option value="visa">Visa</option>
+                <option value="mastercard">Mastercard</option>
+                <option value="giftcard">Giftcard</option>
+            </select><br>
+
+            <label for="subscribe">Subscribe</label>
+            <input type="checkbox" id="subscribe"><br>
+
+            <label for="comment">Comment:</label>
+            <textarea id="comment" rows="3" cols="25"></textarea><br>
+
+            <label for="file">File:</label>
+            <input type="file" id="file" accept="image/png, image/jpeg"><br>
+
+            <input type="reset"><br>
+            <input type="submit">
+            </form>
+        
+        </main>
+
+        <footer style="text-align: center; background-color: #4BC9C7;">
+            <hr>
+            <p>© 2025 Kevin_FPE</p><br>
+        </footer>
     </body>
 </html>
